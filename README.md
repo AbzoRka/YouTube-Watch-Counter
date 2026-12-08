@@ -8,7 +8,7 @@
 
 A lightweight browser extension that tracks and displays right beneath every YouTube video and Short how much real time you have spent watching it.
 
-(<img width="2560" height="1440" alt="4" src="https://github.com/user-attachments/assets/6f0e159e-0f76-4a1a-913c-34d153b7f3d9" />)
+<img width="2560" height="1440" alt="4" src="https://github.com/user-attachments/assets/6f0e159e-0f76-4a1a-913c-34d153b7f3d9" />
 
 ### Key Features
 * **On-Page Watch Timer.** Displays your exact watch time right below the video title, inside the Shorts player, and on video cards across the home feed, search results, and recommendations.
@@ -21,11 +21,11 @@ A lightweight browser extension that tracks and displays right beneath every You
 
 1. Click the green **`<> Code`** button at the top of this page and select **Download ZIP** (or download it from **[Releases](../../releases/latest)**).
 
-(<img width="783" height="644" alt="2" src="https://github.com/user-attachments/assets/73c85696-fce8-4270-a9d3-ed5daf26a204" />)
+<img width="783" height="644" alt="2" src="https://github.com/user-attachments/assets/73c85696-fce8-4270-a9d3-ed5daf26a204" />
 
 2. **Extract (unzip)** the archive into a permanent folder on your PC (e.g. `YouTube-Watch-Counter-main`).
 
-(<img width="836" height="410" alt="3" src="https://github.com/user-attachments/assets/662a2f5e-1e3e-4a58-bc3c-6a2b6cd5fba7" />)
+<img width="836" height="410" alt="3" src="https://github.com/user-attachments/assets/662a2f5e-1e3e-4a58-bc3c-6a2b6cd5fba7" />
 
 3. Open your browser's extensions page:
    * **Google Chrome:** `chrome://extensions`
@@ -35,7 +35,7 @@ A lightweight browser extension that tracks and displays right beneath every You
 4. Turn on **Developer mode** (toggle switch in the top-right corner).
 5. Click **Load unpacked** and select the extracted folder `YouTube-Watch-Counter-main`.
 
-(<img width="2560" height="1440" alt="1" src="https://github.com/user-attachments/assets/3e73ab5d-4919-4e38-814c-a5cf490aa5bb" />)
+<img width="2560" height="1440" alt="1" src="https://github.com/user-attachments/assets/3e73ab5d-4919-4e38-814c-a5cf490aa5bb" />
 
 ---
 
