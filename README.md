@@ -8,13 +8,15 @@
 
 A lightweight browser extension that tracks and displays right beneath every YouTube video and Short how much real time you have spent watching it.
 
-<img width="2560" height="1440" alt="4" src="https://github.com/user-attachments/assets/6f0e159e-0f76-4a1a-913c-34d153b7f3d9" />
+<img width="995" height="512" alt="1" src="https://github.com/user-attachments/assets/c9fe8a72-7189-4c3b-a807-cdb84d841c38" />
 
 ### Key Features
 * **On-Page Watch Timer.** Displays your exact watch time right below the video title, inside the Shorts player, and on video cards across the home feed, search results, and recommendations.
 * **Separate Video & Shorts Stats.** Clean popup dashboard featuring a top-watched leaderboard with rank badges, search bar, "Today" counter, and sorting by watch time or recent activity.
 * **Daily Streak Counter.** Tracks how many consecutive days you watch YouTube and saves your all-time personal record.
 * **Multi-Tab Protection & Offline Support.** Prevents double-counting when the same video is open in multiple tabs, filters out accidental clicks under 5 seconds, and stores all data locally on your device.
+
+> **Note:** Watch time is tracked starting from the moment you install the extension. Videos and Shorts you watched before installing cannot be counted retroactively.
 
 ### How to Download & Install
 > **Important:** Make sure to extract (unzip) the downloaded archive into a permanent folder on your computer. Do not delete this folder after installing, otherwise the browser will disable the extension.
@@ -50,6 +52,8 @@ A lightweight browser extension that tracks and displays right beneath every You
 * **Раздельная статистика Видео и Shorts.** Удобное меню с рейтингом самых просмотренных роликов, поиском по названиям, счётчиком за сегодня и сортировкой по времени или недавним просмотрам.
 * **Серия дней подряд (стрик).** Отслеживает, сколько дней без перерыва вы заходите на YouTube, и сохраняет ваш личный рекорд.
 * **Защита от дублирования и работа офлайн.** Не удваивает время при открытии одного видео в нескольких вкладках, игнорирует случайные клики до 5 секунд и хранит всю базу локально на вашем компьютере.
+
+> **Примечание:** Подсчёт времени начинается с момента установки расширения. Видео и Shorts, которые вы смотрели до установки, задним числом не засчитываются.
 
 ### Как скачать и установить
 > **Важно:** Обязательно распакуйте скачанный архив в постоянную папку на компьютере и не удаляйте её после установки, иначе браузер отключит расширение.
