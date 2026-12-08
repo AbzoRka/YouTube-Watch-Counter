@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 360px;
+      margin: 0;
+      padding: 14px;
+      background-color: #0f0f0f;
+      color: #f1f1f1;
+      font-family: Roboto, Arial, sans-serif;
+      font-size: 13px;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .header-title {
+      font-size: 15px;
+      font-weight: 600;
+      color: #f1f1f1;
+    }
+    .streak-badge {
+      font-size: 11px;
+      font-weight: 600;
+      color: #3ea6ff;
+      background: rgba(62, 166, 255, 0.12);
+      border: 1px solid rgba(62, 166, 255, 0.25);
+      padding: 3px 8px;
+      border-radius: 5px;
+      cursor: help;
+    }
+    .tabs {
+      display: flex;
+      gap: 4px;
+      margin-bottom: 12px;
+      background: #181818;
+      padding: 3px;
+      border-radius: 6px;
+      border: 1px solid #272727;
+    }
+    .tab-btn {
+      flex: 1;
+      padding: 6px 10px;
+      border: none;
+      border-radius: 4px;
+      background: transparent;
+      color: #aaaaaa;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    .tab-btn.active {
+      background: #272727;
+      color: #3ea6ff;
+      font-weight: 600;
+    }
+    .stats-box {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .stat-card {
+      flex: 1;
+      background: #181818;
+      border: 1px solid #272727;
+      padding: 9px 6px;
+      border-radius: 6px;
+      text-align: center;
+    }
+    .stat-val {
+      font-size: 14px;
+      font-weight: 600;
+      color: #ffffff;
+      margin-bottom: 3px;
+    }
+    .stat-val.accent {
+      color: #3ea6ff;
+    }
+    .stat-label {
+      font-size: 10px;
+      color: #888888;
+    }
+    .search-wrap {
+      position: relative;
+      margin-bottom: 10px;
+    }
+    .search-input {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 7px 10px;
+      border-radius: 6px;
+      border: 1px solid #272727;
+      background: #181818;
+      color: #f1f1f1;
+      font-size: 12px;
+      outline: none;
+    }
+    .search-input:focus {
+      border-color: #3ea6ff;
+    }
+    .timer-wrap {
+      width: 100%;
+      height: 2px;
+      background: #272727;
+      border-radius: 1px;
+      overflow: hidden;
+      margin-bottom: 8px;
+    }
+    .timer-bar {
+      width: 100%;
+      height: 100%;
+      background: #3ea6ff;
+      transform-origin: left;
+    }
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+    }
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .section-title {
+      font-size: 11px;
+      color: #888888;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      font-weight: 500;
+    }
+    .sort-btn {
+      background: #181818;
+      border: 1px solid #272727;
+      color: #aaaaaa;
+      font-size: 10px;
+      padding: 2px 6px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .sort-btn:hover {
+      border-color: #3ea6ff;
+      color: #3ea6ff;
+    }
+    .timer-text {
+      font-size: 11px;
+      color: #666666;
+    }
+    .video-list {
+      max-height: 260px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding-right: 4px;
+    }
+    .video-list::-webkit-scrollbar {
+      width: 6px;
+    }
+    .video-list::-webkit-scrollbar-track {
+      background: #141414;
+      border-radius: 3px;
+    }
+    .video-list::-webkit-scrollbar-thumb {
+      background: #333333;
+      border-radius: 3px;
+    }
+    .video-list::-webkit-scrollbar-thumb:hover {
+      background: #3ea6ff;
+    }
+    .video-item {
+      background: #181818;
+      border: 1px solid #242424;
+      padding: 8px 10px;
+      border-radius: 6px;
+      text-decoration: none;
+      color: #f1f1f1;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .video-item:hover {
+      background: #222222;
+      border-color: #333333;
+    }
+    .video-rank {
+      min-width: 22px;
+      height: 22px;
+      border-radius: 5px;
+      background: #222222;
+      color: #888888;
+      font-size: 11px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .video-rank.top-1 {
+      background: rgba(255, 215, 0, 0.15);
+      color: #ffd700;
+      border: 1px solid rgba(255, 215, 0, 0.3);
+    }
+    .video-rank.top-2 {
+      background: rgba(192, 192, 192, 0.15);
+      color: #e0e0e0;
+      border: 1px solid rgba(192, 192, 192, 0.3);
+    }
+    .video-rank.top-3 {
+      background: rgba(205, 127, 50, 0.15);
+      color: #e59866;
+      border: 1px solid rgba(205, 127, 50, 0.3);
+    }
+    .video-info {
+      flex: 1;
+      min-width: 0;
+    }
+    .video-title {
+      font-size: 12px;
+      font-weight: 500;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      margin-bottom: 3px;
+    }
+    .video-time {
+      font-size: 11px;
+      color: #3ea6ff;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <span class="header-title">YouTube Watch Counter</span>
+    <span class="streak-badge" id="streak-badge" title="Рекорд: 0 дн.">Серия: 0 дн.</span>
+  </div>
+
+  <div class="tabs">
+    <button class="tab-btn active" id="tab-video">Видео</button>
+    <button class="tab-btn" id="tab-short">Shorts</button>
+  </div>
+
+  <div class="stats-box">
+    <div class="stat-card">
+      <div class="stat-val accent" id="today-time">0 сек</div>
+      <div class="stat-label">Сегодня</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-val" id="total-time">0 мин</div>
+      <div class="stat-label" id="time-label">Всего видео</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-val" id="total-videos">0</div>
+      <div class="stat-label" id="count-label">Видео в базе</div>
+    </div>
+  </div>
+
+  <div class="search-wrap">
+    <input type="text" class="search-input" id="search-input" placeholder="Поиск по названию...">
+  </div>
+
+  <div class="timer-wrap">
+    <div class="timer-bar" id="timer-bar"></div>
+  </div>
+
+  <div class="section-header">
+    <div class="header-left">
+      <div class="section-title" id="list-title">Топ видео</div>
+      <button class="sort-btn" id="sort-btn">По времени</button>
+    </div>
+    <div class="timer-text" id="timer-text">5 с</div>
+  </div>
+
+  <div class="video-list" id="video-list"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Watch Counter",
+  "version": "1.1.0",
+  "description": "Показывает прямо под видео, сколько времени вы уже потратили на его просмотр раньше.",
+  "permissions": ["storage", "unlimitedStorage"],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
